@@ -118,4 +118,3 @@ Experienced biomedical scientist with over 10 years in clinical molecular diagno
 
 ---
 
-*Explore the repository for detailed research data, scripts, and publications demonstrating Dr. Tabebi’s scientific expertise and contributions.*
